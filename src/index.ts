@@ -1,8 +1,8 @@
 /**
- * HospitalRun Core - Shared Interfaces and Models
- * 
+ * LaHIM Core - Shared Interfaces and Models
+ *
  * This package exports shared types, schemas, and standards
- * used across the HospitalRun application.
+ * used across the LaHIM platform.
  */
 
 // Type definitions for LOINC codes
